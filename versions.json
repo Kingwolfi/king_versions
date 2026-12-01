@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T09:09:42Z",
+  "generatedAt": "2026-12-01T17:56:44Z",
   "source": "local_fxmanifest",
   "message": {
     "enabled": true,
@@ -163,7 +163,7 @@
       "importance": "important"
     },
     "king_inventory": {
-      "version": "1.0.10"
+      "version": "1.0.11"
     },
     "king_keys": {
       "version": "1.0.15"
@@ -275,10 +275,10 @@
       "version": "1.0.4"
     },
     "king_radiation": {
-      "version": "1.0.6"
+      "version": "1.0.7"
     },
     "king_radiation_stream": {
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     "king_ragdoll": {
       "version": "1.0.3"
