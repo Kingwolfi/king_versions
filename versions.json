@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T17:48:36Z",
+  "generatedAt": "2026-12-03T13:51:44Z",
   "source": "local_fxmanifest",
   "message": {
     "enabled": true,
@@ -33,7 +33,7 @@
       "version": "1.0.6"
     },
     "king_bag": {
-      "version": "1.0.3"
+      "version": "1.0.4"
     },
     "king_banking": {
       "version": "1.0.20"
@@ -45,7 +45,7 @@
       "version": "1.0.4"
     },
     "king_buffs": {
-      "version": "1.0.7"
+      "version": "1.0.8"
     },
     "king_cablecar": {
       "version": "1.0.5"
@@ -66,7 +66,7 @@
       "version": "1.1.14"
     },
     "king_core": {
-      "version": "1.1.63"
+      "version": "1.1.64"
     },
     "king_core_test": {
       "version": "1.1.29"
@@ -107,7 +107,7 @@
       "version": "2.0.4"
     },
     "king_evidence": {
-      "version": "1.0.4"
+      "version": "1.0.5"
     },
     "king_evidence_props": {
       "version": "1.0.2"
@@ -139,8 +139,7 @@
       "version": "1.0.7"
     },
     "king_graffiti": {
-      "version": "1.0.9",
-      "importance": "important"
+      "version": "1.0.10"
     },
     "king_guidance": {
       "version": "1.0.5",
@@ -156,14 +155,14 @@
       "version": "1.0.11"
     },
     "king_immigration_office": {
-      "version": "1.0.14"
+      "version": "1.0.15"
     },
     "king_insurance": {
       "version": "1.0.8",
       "importance": "important"
     },
     "king_inventory": {
-      "version": "1.0.12"
+      "version": "1.0.13"
     },
     "king_keys": {
       "version": "1.0.15"
@@ -178,7 +177,7 @@
       "version": "1.0.4"
     },
     "king_loadingscreen": {
-      "version": "1.0.12"
+      "version": "1.0.13"
     },
     "king_loot": {
       "version": "1.0.11"
@@ -204,7 +203,7 @@
       "version": "1.0.6"
     },
     "king_media_network": {
-      "version": "1.0.21"
+      "version": "1.0.22"
     },
     "king_media_upload": {
       "version": "0.1.4"
@@ -275,7 +274,7 @@
       "version": "1.0.4"
     },
     "king_radiation": {
-      "version": "1.0.12"
+      "version": "1.0.13"
     },
     "king_radiation_stream": {
       "version": "1.0.3"
@@ -294,12 +293,7 @@
       "importance": "important"
     },
     "king_shop": {
-      "version": "1.0.26",
-      "importance": "important",
-      "notes": [
-        "Benötigt king_core 1.1.50 oder neuer. Gemeinsam aktualisieren und den vollständigen FXServer neu starten.",
-        "Gezielte aktive Rollenabfragen und zentraler providerbasierter Dienststatus für die Polizeianforderung."
-      ]
+      "version": "1.0.27"
     },
     "king_sit": {
       "version": "1.0.6"
