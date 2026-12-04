@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T12:16:03Z",
+  "generatedAt": "2026-12-04T23:21:40Z",
   "source": "local_fxmanifest",
   "message": {
     "enabled": true,
@@ -379,7 +379,7 @@
       "version": "1.0.5"
     },
     "king_vending_machine": {
-      "version": "1.0.11"
+      "version": "1.0.12"
     },
     "king_voicemute": {
       "version": "1.0.3"
