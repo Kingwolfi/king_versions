@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T13:51:44Z",
+  "generatedAt": "2026-12-04T12:16:03Z",
   "source": "local_fxmanifest",
   "message": {
     "enabled": true,
@@ -66,7 +66,7 @@
       "version": "1.1.14"
     },
     "king_core": {
-      "version": "1.1.64"
+      "version": "1.1.65"
     },
     "king_core_test": {
       "version": "1.1.29"
@@ -98,7 +98,7 @@
       "importance": "important"
     },
     "king_energy": {
-      "version": "1.0.3"
+      "version": "1.0.4"
     },
     "king_entitysync": {
       "version": "2.0.8"
@@ -274,7 +274,7 @@
       "version": "1.0.4"
     },
     "king_radiation": {
-      "version": "1.0.13"
+      "version": "1.0.14"
     },
     "king_radiation_stream": {
       "version": "1.0.3"
