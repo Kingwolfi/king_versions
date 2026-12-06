@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T17:08:34Z",
+  "generatedAt": "2026-12-06T18:24:38Z",
   "source": "local_fxmanifest",
   "message": {
     "enabled": true,
@@ -207,7 +207,7 @@
       "version": "1.0.5"
     },
     "king_multichar": {
-      "version": "1.0.3"
+      "version": "1.0.4"
     },
     "king_multichar_stream": {
       "version": "1.0.2"
