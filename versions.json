@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T17:03:19Z",
+  "generatedAt": "2026-12-06T17:08:34Z",
   "source": "local_fxmanifest",
   "message": {
     "enabled": true,
@@ -266,10 +266,10 @@
       "version": "1.0.4"
     },
     "king_radiation": {
-      "version": "1.0.17"
+      "version": "1.0.18"
     },
     "king_radiation_stream": {
-      "version": "1.0.5"
+      "version": "1.0.6"
     },
     "king_ragdoll": {
       "version": "1.0.3"
