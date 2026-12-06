@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T14:43:18Z",
+  "generatedAt": "2026-12-06T14:56:44Z",
   "source": "local_fxmanifest",
   "message": {
     "enabled": true,
@@ -104,7 +104,7 @@
       "version": "2.0.4"
     },
     "king_evidence": {
-      "version": "1.0.5"
+      "version": "1.0.6"
     },
     "king_evidence_props": {
       "version": "1.0.2"
@@ -135,11 +135,7 @@
       "version": "1.0.10"
     },
     "king_guidance": {
-      "version": "1.0.5",
-      "importance": "optional",
-      "notes": [
-        "Weniger wiederholte Rechteabfragen und keine unnötige Clientaktualisierung bei nachgewiesenen reinen Dienstwechseln."
-      ]
+      "version": "1.0.6"
     },
     "king_guidance_props": {
       "version": "1.0.3"
@@ -208,7 +204,7 @@
       "version": "1.0.5"
     },
     "king_multichar": {
-      "version": "1.0.2"
+      "version": "1.0.3"
     },
     "king_multichar_stream": {
       "version": "1.0.2"
@@ -303,7 +299,7 @@
       ]
     },
     "king_speedtraps": {
-      "version": "1.0.13"
+      "version": "1.0.14"
     },
     "king_speedtraps_detector_lb_phone": {
       "version": "1.0.6"
