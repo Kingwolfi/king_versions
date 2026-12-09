@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T21:16:25Z",
+  "generatedAt": "2026-12-09T16:56:10Z",
   "source": "local_fxmanifest",
   "message": {
     "enabled": true,
@@ -66,7 +66,11 @@
       "version": "1.1.15"
     },
     "king_core": {
-      "version": "1.1.67"
+      "version": "1.1.68",
+      "importance": "important",
+      "notes": [
+        "Medienauslieferung ohne Reverse Proxy; king_tts, king_speak, king_testcenter und king_vehicle_manager brauchen diese Version."
+      ]
     },
     "king_core_test": {
       "version": "1.1.30"
@@ -256,6 +260,9 @@
     "king_pocket_vehicles": {
       "version": "1.0.3"
     },
+    "king_police": {
+      "version": "1.0.0"
+    },
     "king_polyzone": {
       "version": "1.0.5"
     },
@@ -273,6 +280,9 @@
     },
     "king_ragdoll": {
       "version": "1.0.3"
+    },
+    "king_registration": {
+      "version": "1.0.0"
     },
     "king_registration_lb_tablet": {
       "version": "1.0.13"
@@ -295,10 +305,10 @@
     },
     "king_skin_rescue": "1.0.0",
     "king_speak": {
-      "version": "1.0.7",
+      "version": "1.0.8",
       "importance": "important",
       "notes": [
-        "Befehl und Tasten laufen über king.input.registerKeyMap und gehören king_speak; benötigt king_core 1.1.51, gemeinsam aktualisieren."
+        "Benötigt king_core 1.1.68 und king_tts 1.0.11; zusammen aktualisieren."
       ]
     },
     "king_speedtraps": {
@@ -334,13 +344,21 @@
       "version": "1.0.3"
     },
     "king_testcenter": {
-      "version": "1.0.2"
+      "version": "1.0.3",
+      "importance": "important",
+      "notes": [
+        "Benötigt king_core 1.1.68 (Medienauslieferung ohne Reverse Proxy); zusammen mit king_core aktualisieren."
+      ]
     },
     "king_tower": {
       "version": "1.3.3"
     },
     "king_tts": {
-      "version": "1.0.10"
+      "version": "1.0.11",
+      "importance": "important",
+      "notes": [
+        "Benötigt king_core 1.1.68 (Medienauslieferung ohne Reverse Proxy); zusammen mit king_core aktualisieren."
+      ]
     },
     "king_ui_template": {
       "version": "1.0.3"
@@ -359,7 +377,11 @@
       ]
     },
     "king_vehicle_manager": {
-      "version": "1.0.8"
+      "version": "1.0.9",
+      "importance": "important",
+      "notes": [
+        "Benötigt king_core 1.1.68 (Medienauslieferung ohne Reverse Proxy); zusammen mit king_core aktualisieren."
+      ]
     },
     "king_vehicle_mods": {
       "version": "1.0.4"
