@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T16:56:10Z",
+  "generatedAt": "2026-12-10T10:04:32Z",
   "source": "local_fxmanifest",
   "message": {
     "enabled": true,
@@ -66,11 +66,7 @@
       "version": "1.1.15"
     },
     "king_core": {
-      "version": "1.1.68",
-      "importance": "important",
-      "notes": [
-        "Medienauslieferung ohne Reverse Proxy; king_tts, king_speak, king_testcenter und king_vehicle_manager brauchen diese Version."
-      ]
+      "version": "1.1.69"
     },
     "king_core_test": {
       "version": "1.1.30"
@@ -261,7 +257,7 @@
       "version": "1.0.3"
     },
     "king_police": {
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     "king_polyzone": {
       "version": "1.0.5"
@@ -282,7 +278,7 @@
       "version": "1.0.3"
     },
     "king_registration": {
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     "king_registration_lb_tablet": {
       "version": "1.0.13"
@@ -344,11 +340,7 @@
       "version": "1.0.3"
     },
     "king_testcenter": {
-      "version": "1.0.3",
-      "importance": "important",
-      "notes": [
-        "Benötigt king_core 1.1.68 (Medienauslieferung ohne Reverse Proxy); zusammen mit king_core aktualisieren."
-      ]
+      "version": "1.0.4"
     },
     "king_tower": {
       "version": "1.3.3"
@@ -377,11 +369,7 @@
       ]
     },
     "king_vehicle_manager": {
-      "version": "1.0.9",
-      "importance": "important",
-      "notes": [
-        "Benötigt king_core 1.1.68 (Medienauslieferung ohne Reverse Proxy); zusammen mit king_core aktualisieren."
-      ]
+      "version": "1.0.10"
     },
     "king_vehicle_mods": {
       "version": "1.0.4"
