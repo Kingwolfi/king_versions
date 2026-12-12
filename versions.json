@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T18:47:18Z",
+  "generatedAt": "2026-12-12T11:52:21Z",
   "source": "local_fxmanifest",
   "message": {
     "enabled": true,
@@ -30,7 +30,7 @@
       "version": "1.0.1"
     },
     "king_arcade": {
-      "version": "1.0.7"
+      "version": "1.0.8"
     },
     "king_bag": {
       "version": "1.0.4"
@@ -169,7 +169,7 @@
       "version": "1.0.4"
     },
     "king_loadingscreen": {
-      "version": "1.0.14"
+      "version": "1.0.15"
     },
     "king_loot": {
       "version": "1.0.12"
