@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T11:52:21Z",
+  "generatedAt": "2026-12-12T13:11:54Z",
   "source": "local_fxmanifest",
   "message": {
     "enabled": true,
@@ -66,7 +66,7 @@
       "version": "1.1.15"
     },
     "king_core": {
-      "version": "1.1.71"
+      "version": "1.1.72"
     },
     "king_core_test": {
       "version": "1.1.30"
@@ -87,11 +87,7 @@
       "version": "1.0.5"
     },
     "king_documents": {
-      "version": "1.0.24",
-      "importance": "important",
-      "notes": [
-        "Benötigt king_core 1.1.55."
-      ]
+      "version": "1.0.25"
     },
     "king_easter": {
       "version": "1.0.3"
@@ -154,7 +150,7 @@
       "importance": "important"
     },
     "king_inventory": {
-      "version": "1.0.13"
+      "version": "1.0.14"
     },
     "king_keys": {
       "version": "1.0.15"
