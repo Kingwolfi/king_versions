@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T16:43:04Z",
+  "generatedAt": "2026-12-18T10:08:47Z",
   "source": "local_fxmanifest",
   "message": {
     "enabled": true,
@@ -150,7 +150,7 @@
       "importance": "important"
     },
     "king_inventory": {
-      "version": "1.0.17"
+      "version": "1.0.18"
     },
     "king_keys": {
       "version": "1.0.15"
