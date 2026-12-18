@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T10:08:47Z",
+  "generatedAt": "2026-12-18T10:49:08Z",
   "source": "local_fxmanifest",
   "message": {
     "enabled": true,
@@ -63,10 +63,10 @@
       "version": "1.0.6"
     },
     "king_consumables": {
-      "version": "1.1.15"
+      "version": "1.1.16"
     },
     "king_core": {
-      "version": "1.1.77"
+      "version": "1.1.78"
     },
     "king_core_test": {
       "version": "1.1.30"
