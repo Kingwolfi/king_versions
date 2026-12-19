@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:43:38Z",
+  "generatedAt": "2026-12-19T10:58:49Z",
   "source": "local_fxmanifest",
   "message": {
     "enabled": true,
@@ -66,7 +66,7 @@
       "version": "1.1.17"
     },
     "king_core": {
-      "version": "1.1.78"
+      "version": "1.1.79"
     },
     "king_core_test": {
       "version": "1.1.30"
@@ -90,7 +90,7 @@
       "version": "1.0.26"
     },
     "king_easter": {
-      "version": "1.0.3"
+      "version": "1.0.4"
     },
     "king_elevator": {
       "version": "1.0.4",
@@ -112,7 +112,7 @@
       "version": "1.0.7"
     },
     "king_farming": {
-      "version": "1.0.17"
+      "version": "1.0.18"
     },
     "king_fire": {
       "version": "1.0.5"
@@ -143,7 +143,7 @@
       "version": "1.0.12"
     },
     "king_immigration_office": {
-      "version": "1.0.16"
+      "version": "1.0.17"
     },
     "king_insurance": {
       "version": "1.0.8",
@@ -168,7 +168,7 @@
       "version": "1.0.15"
     },
     "king_loot": {
-      "version": "1.0.12"
+      "version": "1.0.13"
     },
     "king_lost_and_found": {
       "version": "1.0.4"
@@ -215,13 +215,13 @@
       "version": "1.0.2"
     },
     "king_npc": {
-      "version": "1.0.9"
+      "version": "1.0.10"
     },
     "king_order": {
       "version": "1.0.13"
     },
     "king_parking": {
-      "version": "1.0.5"
+      "version": "1.0.6"
     },
     "king_paycheck": {
       "version": "1.0.5",
@@ -234,7 +234,7 @@
       "version": "1.0.4"
     },
     "king_pets": {
-      "version": "1.0.12"
+      "version": "1.0.13"
     },
     "king_pets_chicken": {
       "version": "1.0.3"
@@ -268,7 +268,7 @@
       "version": "1.0.5"
     },
     "king_radiation": {
-      "version": "1.0.18"
+      "version": "1.0.19"
     },
     "king_radiation_stream": {
       "version": "1.0.6"
@@ -392,7 +392,7 @@
       "version": "1.0.8"
     },
     "king_weather": {
-      "version": "1.0.5"
+      "version": "1.0.6"
     },
     "king_worldobjects": {
       "version": "1.0.27"
