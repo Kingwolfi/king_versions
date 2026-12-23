@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T12:45:31Z",
+  "generatedAt": "2026-12-23T20:20:25Z",
   "source": "local_fxmanifest",
   "message": {
     "enabled": true,
@@ -36,7 +36,7 @@
       "version": "1.0.4"
     },
     "king_banking": {
-      "version": "1.0.22"
+      "version": "1.0.23"
     },
     "king_billing": {
       "version": "1.0.16"
@@ -66,7 +66,7 @@
       "version": "1.1.17"
     },
     "king_core": {
-      "version": "1.1.81"
+      "version": "1.1.82"
     },
     "king_core_test": {
       "version": "1.1.30"
