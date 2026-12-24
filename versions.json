@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T14:09:58Z",
+  "generatedAt": "2026-12-24T23:36:35Z",
   "source": "local_fxmanifest",
   "message": {
     "enabled": true,
@@ -17,127 +17,121 @@
   },
   "resources": {
     "king_access": {
-      "version": "1.0.15",
-      "importance": "important"
+      "version": "1.0.16"
     },
     "king_admin": {
-      "version": "1.0.28"
+      "version": "1.0.29"
     },
     "king_advent": {
-      "version": "1.0.2"
+      "version": "1.0.3"
     },
     "king_advent_props": {
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     "king_arcade": {
-      "version": "1.0.8"
+      "version": "1.0.9"
     },
     "king_bag": {
       "version": "1.0.4"
     },
     "king_banking": {
-      "version": "1.0.23"
+      "version": "1.0.24"
     },
     "king_billing": {
-      "version": "1.0.16"
+      "version": "1.0.17"
     },
     "king_blackmarket": {
-      "version": "1.0.4"
+      "version": "1.0.5"
     },
     "king_buffs": {
-      "version": "1.0.8"
-    },
-    "king_cablecar": {
-      "version": "1.0.5"
-    },
-    "king_cards": {
-      "version": "1.0.4"
-    },
-    "king_cloth_manager": {
-      "version": "1.0.4"
-    },
-    "king_clothing": {
-      "version": "1.0.6"
-    },
-    "king_combatmode": {
-      "version": "1.0.6"
-    },
-    "king_consumables": {
-      "version": "1.1.17"
-    },
-    "king_core": {
-      "version": "1.1.83"
-    },
-    "king_core_test": {
-      "version": "1.1.30"
-    },
-    "king_crafting": {
-      "version": "1.0.11"
-    },
-    "king_crossworld": {
-      "version": "1.0.2"
-    },
-    "king_dishwasher": {
-      "version": "1.0.3"
-    },
-    "king_dispatch_lb_phone": {
-      "version": "1.0.6"
-    },
-    "king_dj_stream": {
-      "version": "1.0.5"
-    },
-    "king_documents": {
-      "version": "1.0.26"
-    },
-    "king_easter": {
-      "version": "1.0.4"
-    },
-    "king_elevator": {
-      "version": "1.0.4",
-      "importance": "important"
-    },
-    "king_entitysync": {
-      "version": "2.0.8"
-    },
-    "king_entitysync_test": {
-      "version": "2.0.4"
-    },
-    "king_evidence": {
-      "version": "1.0.10"
-    },
-    "king_evidence_props": {
-      "version": "1.0.2"
-    },
-    "king_factory": {
-      "version": "1.0.7"
-    },
-    "king_farming": {
-      "version": "1.0.18"
-    },
-    "king_fire": {
-      "version": "1.0.5"
-    },
-    "king_garages": {
-      "version": "1.0.18",
-      "importance": "optional",
-      "notes": [
-        "Job-/Gangwechsel aktualisieren nur die betroffenen Spielersitzungen; weniger wiederholte Rechteprüfungen innerhalb einer Garagenansicht."
-      ]
-    },
-    "king_gathering": {
       "version": "1.0.9"
     },
-    "king_government": {
-      "version": "1.0.7"
-    },
-    "king_graffiti": {
-      "version": "1.0.10"
-    },
-    "king_guidance": {
+    "king_cablecar": {
       "version": "1.0.6"
     },
-    "king_guidance_props": {
+    "king_cards": {
+      "version": "1.0.5"
+    },
+    "king_cloth_manager": {
+      "version": "1.0.5"
+    },
+    "king_clothing": {
+      "version": "1.0.7"
+    },
+    "king_combatmode": {
+      "version": "1.0.7"
+    },
+    "king_consumables": {
+      "version": "1.1.18"
+    },
+    "king_core": {
+      "version": "1.1.84"
+    },
+    "king_core_test": {
+      "version": "1.1.31"
+    },
+    "king_crafting": {
+      "version": "1.0.12"
+    },
+    "king_crossworld": {
       "version": "1.0.3"
+    },
+    "king_dishwasher": {
+      "version": "1.0.4"
+    },
+    "king_dispatch_lb_phone": {
+      "version": "1.0.7"
+    },
+    "king_dj_stream": {
+      "version": "1.0.6"
+    },
+    "king_documents": {
+      "version": "1.0.27"
+    },
+    "king_easter": {
+      "version": "1.0.5"
+    },
+    "king_elevator": {
+      "version": "1.0.5"
+    },
+    "king_entitysync": {
+      "version": "2.0.9"
+    },
+    "king_entitysync_test": {
+      "version": "2.0.5"
+    },
+    "king_evidence": {
+      "version": "1.0.11"
+    },
+    "king_evidence_props": {
+      "version": "1.0.3"
+    },
+    "king_factory": {
+      "version": "1.0.8"
+    },
+    "king_farming": {
+      "version": "1.0.19"
+    },
+    "king_fire": {
+      "version": "1.0.6"
+    },
+    "king_garages": {
+      "version": "1.0.19"
+    },
+    "king_gathering": {
+      "version": "1.0.10"
+    },
+    "king_government": {
+      "version": "1.0.8"
+    },
+    "king_graffiti": {
+      "version": "1.0.11"
+    },
+    "king_guidance": {
+      "version": "1.0.7"
+    },
+    "king_guidance_props": {
+      "version": "1.0.4"
     },
     "king_housing": {
       "version": "1.0.12"
@@ -146,98 +140,88 @@
       "version": "1.0.17"
     },
     "king_insurance": {
-      "version": "1.0.8",
-      "importance": "important"
+      "version": "1.0.9"
     },
     "king_inventory": {
-      "version": "1.0.19"
+      "version": "1.0.20"
     },
     "king_keys": {
-      "version": "1.0.15"
+      "version": "1.0.16"
     },
     "king_keys_lb_phone": {
-      "version": "1.0.6"
+      "version": "1.0.7"
     },
     "king_lb_payphone": {
-      "version": "1.0.3"
+      "version": "1.0.4"
     },
     "king_licence_manager": {
-      "version": "1.0.4"
+      "version": "1.0.5"
     },
     "king_loadingscreen": {
       "version": "1.0.15"
     },
     "king_loot": {
-      "version": "1.0.13"
+      "version": "1.0.14"
     },
     "king_lost_and_found": {
-      "version": "1.0.4"
-    },
-    "king_lucky_game": {
-      "version": "1.0.6"
-    },
-    "king_manager": {
-      "version": "1.0.7"
-    },
-    "king_map_manager": {
-      "version": "1.0.8",
-      "importance": "important",
-      "notes": [
-        "Requires a one-time external migration of existing categories, exclusions and player filters before upgrading. Migration tools are not included in the resource package.",
-        "Adds an admin blip creator with private notes and local sprite previews."
-      ]
-    },
-    "king_market": {
-      "version": "1.0.6"
-    },
-    "king_mdt": {
-      "version": "1.0.6"
-    },
-    "king_media_network": {
-      "version": "1.0.25"
-    },
-    "king_media_upload": {
-      "version": "0.1.5"
-    },
-    "king_money": {
-      "version": "1.0.4"
-    },
-    "king_mugshot": {
       "version": "1.0.5"
     },
+    "king_lucky_game": {
+      "version": "1.0.7"
+    },
+    "king_manager": {
+      "version": "1.0.8"
+    },
+    "king_map_manager": {
+      "version": "1.0.9"
+    },
+    "king_market": {
+      "version": "1.0.7"
+    },
+    "king_mdt": {
+      "version": "1.0.7"
+    },
+    "king_media_network": {
+      "version": "1.0.26"
+    },
+    "king_media_upload": {
+      "version": "0.1.6"
+    },
+    "king_money": {
+      "version": "1.0.5"
+    },
+    "king_mugshot": {
+      "version": "1.0.6"
+    },
     "king_multichar": {
-      "version": "1.0.4"
+      "version": "1.0.5"
     },
     "king_multichar_stream": {
       "version": "1.0.2"
     },
     "king_notebook": {
-      "version": "1.0.2"
+      "version": "1.0.3"
     },
     "king_npc": {
-      "version": "1.0.10"
+      "version": "1.0.11"
     },
     "king_order": {
-      "version": "1.0.13"
+      "version": "1.0.14"
     },
     "king_parking": {
-      "version": "1.0.6"
+      "version": "1.0.7"
     },
     "king_paycheck": {
-      "version": "1.0.5",
-      "importance": "important",
-      "notes": [
-        "Behebt falsche Anspruchssperren und Rücknahmen bei einem Periodenwechsel während laufender SQL- oder Zahlungsvorgänge."
-      ]
+      "version": "1.0.6"
     },
     "king_ped_costume": {
-      "version": "1.0.4"
+      "version": "1.0.5"
     },
     "king_pets": {
-      "version": "1.0.13"
+      "version": "1.0.14"
     },
     "king_pets_chicken": {
-      "version": "1.0.3"
+      "version": "1.0.4"
     },
     "king_phone_charger": {
       "version": "1.0.8"
@@ -246,156 +230,131 @@
       "version": "1.0.1"
     },
     "king_pick_a_number": {
-      "version": "1.0.5",
-      "importance": "important",
-      "notes": [
-        "Sichert die Ticketausgabe serverseitig mit System-, Aktivstatus-, Distanz- und Cooldown-Prüfungen ab und entfernt den ungeschützten zweiten Ausgabeweg."
-      ]
+      "version": "1.0.6"
     },
     "king_pocket_vehicles": {
-      "version": "1.0.3"
-    },
-    "king_police": {
-      "version": "1.0.5"
-    },
-    "king_polyzone": {
-      "version": "1.0.5"
-    },
-    "king_quest": {
       "version": "1.0.4"
     },
-    "king_racing": {
+    "king_police": {
+      "version": "1.0.6"
+    },
+    "king_polyzone": {
+      "version": "1.0.6"
+    },
+    "king_quest": {
       "version": "1.0.5"
     },
+    "king_racing": {
+      "version": "1.0.6"
+    },
     "king_radiation": {
-      "version": "1.0.19"
+      "version": "1.0.20"
     },
     "king_radiation_stream": {
       "version": "1.0.6"
     },
     "king_ragdoll": {
-      "version": "1.0.3"
-    },
-    "king_registration": {
-      "version": "1.0.3"
-    },
-    "king_registration_lb_tablet": {
-      "version": "1.0.13"
-    },
-    "king_scratchcard": {
       "version": "1.0.4"
     },
+    "king_registration": {
+      "version": "1.0.4"
+    },
+    "king_registration_lb_tablet": {
+      "version": "1.0.14"
+    },
+    "king_scratchcard": {
+      "version": "1.0.5"
+    },
     "king_self_storage": {
-      "version": "1.0.9",
-      "importance": "important"
+      "version": "1.0.10"
     },
     "king_shop": {
-      "version": "1.0.28"
+      "version": "1.0.29"
     },
     "king_sit": {
-      "version": "1.0.6"
+      "version": "1.0.7"
     },
     "king_skills": {
-      "version": "1.0.13"
+      "version": "1.0.14"
     },
     "king_skin_rescue": "1.0.0",
     "king_speak": {
-      "version": "1.0.8",
-      "importance": "important",
-      "notes": [
-        "Benötigt king_core 1.1.68 und king_tts 1.0.11; zusammen aktualisieren."
-      ]
+      "version": "1.0.9"
     },
     "king_speedtraps": {
-      "version": "1.0.14"
+      "version": "1.0.15"
     },
     "king_speedtraps_detector_lb_phone": {
-      "version": "1.0.6"
+      "version": "1.0.7"
     },
     "king_speedtraps_props": {
-      "version": "1.0.3"
-    },
-    "king_spikestrips": {
-      "version": "1.0.3"
-    },
-    "king_starter_items": {
-      "version": "1.0.12",
-      "importance": "important",
-      "notes": [
-        "Schließt die wiederholbare Starterpaket-Ausgabe über ein öffentliches Client-Event. Einreise und Admin verwenden weiterhin den lokalen Serverhandler."
-      ]
-    },
-    "king_target": {
       "version": "1.0.4"
     },
-    "king_tattoos": {
-      "version": "1.0.6",
-      "importance": "important",
-      "notes": [
-        "Bringt einen eigenen, aus den GTA-Spieldateien erzeugten Grundkatalog mit und braucht illenium-appearance dafür nicht mehr; gemeinsam mit king_core 1.1.51 aktualisieren."
-      ]
+    "king_spikestrips": {
+      "version": "1.0.4"
     },
-    "king_tattoos_stream": {
-      "version": "1.0.3"
+    "king_starter_items": {
+      "version": "1.0.13"
     },
-    "king_testcenter": {
+    "king_target": {
       "version": "1.0.5"
     },
+    "king_tattoos": {
+      "version": "1.0.7"
+    },
+    "king_tattoos_stream": {
+      "version": "1.0.4"
+    },
+    "king_testcenter": {
+      "version": "1.0.6"
+    },
     "king_tower": {
-      "version": "1.3.3"
+      "version": "1.3.4"
     },
     "king_tts": {
-      "version": "1.0.11",
-      "importance": "important",
-      "notes": [
-        "Benötigt king_core 1.1.68 (Medienauslieferung ohne Reverse Proxy); zusammen mit king_core aktualisieren."
-      ]
+      "version": "1.0.12"
     },
     "king_ui_template": {
       "version": "1.0.3"
     },
     "king_used_vehicles": {
-      "version": "1.0.55"
+      "version": "1.0.56"
     },
     "king_user_menu": {
-      "version": "1.0.3"
+      "version": "1.0.4"
     },
     "king_vehicle_customs": {
-      "version": "1.0.7",
-      "importance": "optional",
-      "notes": [
-        "Spieler sehen übersetzte Meldungen, wenn Garagenstatus oder Fahrzeugzuweisung nicht verfügbar sind; Details stehen im Serverlog."
-      ]
-    },
-    "king_vehicle_manager": {
-      "version": "1.0.11"
-    },
-    "king_vehicle_mods": {
-      "version": "1.0.4"
-    },
-    "king_vehicle_registration": {
-      "version": "1.0.12"
-    },
-    "king_vehicle_road_damage": {
-      "version": "1.0.4"
-    },
-    "king_vehicle_saver": {
-      "version": "1.0.5"
-    },
-    "king_vending_machine": {
-      "version": "1.0.15"
-    },
-    "king_voicemute": {
-      "version": "1.0.3"
-    },
-    "king_weapons": {
       "version": "1.0.8"
     },
-    "king_weather": {
+    "king_vehicle_manager": {
+      "version": "1.0.12"
+    },
+    "king_vehicle_mods": {
+      "version": "1.0.5"
+    },
+    "king_vehicle_registration": {
+      "version": "1.0.13"
+    },
+    "king_vehicle_road_damage": {
+      "version": "1.0.5"
+    },
+    "king_vehicle_saver": {
       "version": "1.0.6"
     },
+    "king_vending_machine": {
+      "version": "1.0.16"
+    },
+    "king_voicemute": {
+      "version": "1.0.4"
+    },
+    "king_weapons": {
+      "version": "1.0.9"
+    },
+    "king_weather": {
+      "version": "1.0.7"
+    },
     "king_worldobjects": {
-      "version": "1.0.27"
+      "version": "1.0.28"
     },
     "ls-inventoryhud": {
       "version": "2.1.20",
