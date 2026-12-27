@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T12:51:00Z",
+  "generatedAt": "2026-12-27T12:20:00Z",
   "source": "local_fxmanifest",
   "message": {
     "enabled": true,
@@ -269,7 +269,7 @@
       "version": "1.0.10"
     },
     "king_shop": {
-      "version": "1.0.29"
+      "version": "1.0.30"
     },
     "king_sit": {
       "version": "1.0.7"
