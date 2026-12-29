@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T20:42:56Z",
+  "generatedAt": "2026-12-29T21:18:42Z",
   "source": "local_fxmanifest",
   "message": {
     "enabled": true,
@@ -333,7 +333,7 @@
       "version": "1.0.5"
     },
     "king_vehicle_registration": {
-      "version": "1.0.13"
+      "version": "1.0.14"
     },
     "king_vehicle_road_damage": {
       "version": "1.0.5"
