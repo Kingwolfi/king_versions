@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:49:52Z",
+  "generatedAt": "2026-12-31T15:56:15Z",
   "source": "local_fxmanifest",
   "message": {
     "enabled": true,
@@ -38,7 +38,7 @@
       "version": "1.0.25"
     },
     "king_billing": {
-      "version": "1.0.17"
+      "version": "1.0.18"
     },
     "king_blackmarket": {
       "version": "1.0.5"
@@ -65,7 +65,7 @@
       "version": "1.1.18"
     },
     "king_core": {
-      "version": "1.1.85"
+      "version": "1.1.86"
     },
     "king_core_test": {
       "version": "1.1.31"
@@ -179,7 +179,7 @@
       "version": "1.0.7"
     },
     "king_mdt": {
-      "version": "1.0.7"
+      "version": "1.0.8"
     },
     "king_media_network": {
       "version": "1.0.26"
@@ -236,7 +236,7 @@
       "version": "1.0.4"
     },
     "king_police": {
-      "version": "1.0.6"
+      "version": "1.0.7"
     },
     "king_polyzone": {
       "version": "1.0.6"
