@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T19:18:44Z",
+  "generatedAt": "2027-01-01T21:52:22Z",
   "source": "local_fxmanifest",
   "message": {
     "enabled": true,
@@ -38,7 +38,7 @@
       "version": "1.0.25"
     },
     "king_billing": {
-      "version": "1.0.18"
+      "version": "1.0.19"
     },
     "king_blackmarket": {
       "version": "1.0.5"
@@ -65,7 +65,7 @@
       "version": "1.1.18"
     },
     "king_core": {
-      "version": "1.1.87"
+      "version": "1.1.88"
     },
     "king_core_test": {
       "version": "1.1.31"
@@ -116,7 +116,7 @@
       "version": "1.0.6"
     },
     "king_garages": {
-      "version": "1.0.20"
+      "version": "1.0.21"
     },
     "king_gathering": {
       "version": "1.0.10"
@@ -140,7 +140,7 @@
       "version": "1.0.17"
     },
     "king_insurance": {
-      "version": "1.0.9"
+      "version": "1.0.10"
     },
     "king_inventory": {
       "version": "1.0.21"
@@ -179,7 +179,7 @@
       "version": "1.0.7"
     },
     "king_mdt": {
-      "version": "1.0.8"
+      "version": "1.0.9"
     },
     "king_media_network": {
       "version": "1.0.26"
