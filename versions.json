@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T19:01:02Z",
+  "generatedAt": "2027-01-01T19:18:44Z",
   "source": "local_fxmanifest",
   "message": {
     "enabled": true,
@@ -71,7 +71,7 @@
       "version": "1.1.31"
     },
     "king_crafting": {
-      "version": "1.0.12"
+      "version": "1.0.13"
     },
     "king_crossworld": {
       "version": "1.0.3"
@@ -275,7 +275,7 @@
       "version": "1.0.7"
     },
     "king_skills": {
-      "version": "1.0.14"
+      "version": "1.0.15"
     },
     "king_skin_rescue": "1.0.0",
     "king_speak": {
