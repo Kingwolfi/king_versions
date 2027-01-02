@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T21:55:20Z",
+  "generatedAt": "2027-01-02T09:04:53Z",
   "source": "local_fxmanifest",
   "message": {
     "enabled": true,
@@ -224,7 +224,7 @@
       "version": "1.0.4"
     },
     "king_phone_charger": {
-      "version": "1.0.8"
+      "version": "1.0.9"
     },
     "king_phone_charger_props": {
       "version": "1.0.1"
